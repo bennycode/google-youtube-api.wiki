@@ -1,1 +1,2 @@
 - https://console.developers.google.com/apis/credentials?project=we-love-coding
+- http://www.oracle.com/webfolder/technetwork/tutorials/obe/java/HomeWebsocket/WebsocketHome.html
