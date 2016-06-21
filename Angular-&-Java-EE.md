@@ -7,3 +7,4 @@
 - [Building a Simple App Using Java EE 7 with Angular](https://www.voxxed.com/blog/2015/03/building-a-simple-app-using-java-ee-7-with-angularjs-part-two-crud-rest-validations/)
 - [Integration von AngularJS und Struts](http://www.informatik-aktuell.de/entwicklung/programmiersprachen/integration-von-angularjs-und-struts1-in-webapps.html)
 - [Sample CRUD Application shows a JEE REST Backend and a Angular](https://github.com/jweigend/JEEAngularCRUD)
+- [Develop a web application with AngularJS and Spring MVC](https://samerabdelkafi.wordpress.com/2015/01/25/angularjs/)
