@@ -1,0 +1,1 @@
+- https://blog-de.akquinet.de/2013/03/21/wartbare-rich-web-applications-mit-angularjs-teil-2/
