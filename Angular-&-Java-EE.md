@@ -8,3 +8,4 @@
 - [Integration von AngularJS und Struts](http://www.informatik-aktuell.de/entwicklung/programmiersprachen/integration-von-angularjs-und-struts1-in-webapps.html)
 - [Sample CRUD Application shows a JEE REST Backend and a Angular](https://github.com/jweigend/JEEAngularCRUD)
 - [Develop a web application with AngularJS and Spring MVC](https://samerabdelkafi.wordpress.com/2015/01/25/angularjs/)
+- [Java EE 7 Real World Experience with Angular](http://blog.arungupta.me/log-your-miles-and-community-runs-java-ee-7-real-world-experience/)
