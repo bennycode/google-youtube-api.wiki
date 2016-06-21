@@ -1,1 +1,6 @@
-- https://blog-de.akquinet.de/2013/03/21/wartbare-rich-web-applications-mit-angularjs-teil-2/
+- [Wartbare Rich Web Applications mit Angular](https://blog-de.akquinet.de/2013/03/21/wartbare-rich-web-applications-mit-angularjs-teil-2/)
+- [AngularJS Fundamentals In 60-ish Minutes](https://www.youtube.com/watch?v=i9MHigUZKEM)
+- [AngularJS Meets Java EE 7](https://www.youtube.com/watch?v=kFm45u1koOI)
+- [Java EE 7 - Angular - Sample Application](https://github.com/radcortez/javaee7-angular)
+- [Rich Web Apps mit AngularJS und Java EE](https://itunes.apple.com/de/book/rich-web-apps-mit-angularjs/id847457516)
+- [A Fresh New Take on Angular and Java EE](http://www.beyondjava.net/blog/angularbeans-a-fresh-new-take-on-angularjs-and-javaee/)
