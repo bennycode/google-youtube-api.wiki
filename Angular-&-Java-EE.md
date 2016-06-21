@@ -4,3 +4,4 @@
 - [Java EE 7 - Angular - Sample Application](https://github.com/radcortez/javaee7-angular)
 - [Rich Web Apps mit AngularJS und Java EE](https://itunes.apple.com/de/book/rich-web-apps-mit-angularjs/id847457516)
 - [A Fresh New Take on Angular and Java EE](http://www.beyondjava.net/blog/angularbeans-a-fresh-new-take-on-angularjs-and-javaee/)
+- [Building a Simple App Using Java EE 7 with Angular](https://www.voxxed.com/blog/2015/03/building-a-simple-app-using-java-ee-7-with-angularjs-part-two-crud-rest-validations/)
