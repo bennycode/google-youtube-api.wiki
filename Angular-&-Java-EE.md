@@ -9,3 +9,5 @@
 - [Sample CRUD Application shows a JEE REST Backend and a Angular](https://github.com/jweigend/JEEAngularCRUD)
 - [Develop a web application with AngularJS and Spring MVC](https://samerabdelkafi.wordpress.com/2015/01/25/angularjs/)
 - [Java EE 7 Real World Experience with Angular](http://blog.arungupta.me/log-your-miles-and-community-runs-java-ee-7-real-world-experience/)
+- [Java EE 7 AngularJS Demo app](https://github.com/shekhargulati/hackerpins-demo-app)
+- [Developing Modern Java Web Applications with Java EE 7 and AngularJS](http://de.slideshare.net/shekhargulati/developing-modern-java-web-applications-with-java-ee-7-and-angular-js-33438917)
