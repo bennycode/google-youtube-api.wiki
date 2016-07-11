@@ -13,3 +13,6 @@
 ### Code Samples
 - Java: https://developers.google.com/youtube/v3/code_samples/java
 - JavaScript: https://developers.google.com/youtube/v3/code_samples/javascript
+
+## We Love Coding
+- https://console.developers.google.com/apis/credentials?project=we-love-coding
