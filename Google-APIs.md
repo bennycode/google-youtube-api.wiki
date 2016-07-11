@@ -4,6 +4,9 @@
 - https://developers.google.com/api-client-library/java/
 - https://developers.google.com/api-client-library/java/google-api-java-client/oauth2#web_server_applications
 
+### Code Samples
+- JavaScript: https://developers.google.com/api-client-library/javascript/start/start-js
+
 ## YouTube API
 - https://developers.google.com/youtube/v3/
 
