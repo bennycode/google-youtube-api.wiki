@@ -1,3 +1,4 @@
 - https://github.com/google/google-http-java-client
 - https://developers.google.com/api-client-library/java/
 - https://developers.google.com/api-client-library/java/google-api-java-client/oauth2#web_server_applications
+- https://developers.google.com/youtube/v3/
